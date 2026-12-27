@@ -1,30 +1,46 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./tonic-wordmark-paper.png">
-    <img alt="Tonic" src="./tonic-wordmark-ink.png" width="178">
-  </picture>
+  <a href="https://toniclauncher.com/"><img src="./tonic.jpg" width="100%" alt="Tonic. Your games. One home. A Windows library with Steam, Epic and local games."></a>
 </p>
-
-<p align="center">A Windows game launcher for your desk and your couch.</p>
 
 <p align="center">
-  <a href="https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Setup.exe"><strong>Download for Windows x64</strong></a>
-  · <a href="https://github.com/builtbytonic/tonic-releases/releases/latest">Release notes</a>
-  · <a href="https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Source.zip">Launcher source</a>
+  <strong><a href="https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Setup.exe">Download for Windows x64</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Windows-x64.zip">Portable ZIP</a>
+  &nbsp; · &nbsp; <a href="https://github.com/builtbytonic/tonic-releases/releases/latest">Release notes</a>
+  &nbsp; · &nbsp; <a href="https://toniclauncher.com/#explore">Take the tour</a>
 </p>
 
-## Getting started
+## Pick up where you left off
 
-Run **Tonic-Setup.exe** and choose **Just me** or **Everyone on this PC**. You can also [download the portable ZIP](https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Windows-x64.zip), extract the entire folder and open **tonic.exe**.
+Tonic is a free game launcher for Windows. Connect Steam, find installed Epic games or add a game from your PC. Launch it once and it moves to the front of **Continue playing**.
 
-- Connect Steam, find local Epic Games installations or link a game you already have.
-- Browse with a controller, mouse or keyboard. Tonic switches controls as you play.
-- Play locally without a Tonic account. To add friends, select your avatar, create an account, verify your email and share your friend code.
+<p>
+  <a href="./tonic-search.jpg"><img width="49%" src="./tonic-search.jpg" alt="Search results in Tonic’s light theme"></a>
+  <a href="./tonic-custom.jpg"><img width="49%" src="./tonic-custom.jpg" alt="A custom game page with a transparent logo and a screenshot gallery"></a>
+</p>
 
-Find updates under **Profile → Settings → Updates**. The launcher verifies update signatures. This preview does not have a Windows publisher certificate.
+- **At your desk** · Search by title, browse collections and manage several games at once.
+- **On the couch** · Switch to the console layout and browse with a controller.
+- **Your own games** · Add a cover, banner, logo, screenshots and an optional music track to a custom entry.
 
-## Source and licensing
+## Get started
 
-This repository hosts official Windows releases. Each release includes **Tonic-Source.zip** with the corresponding launcher and installer source, build instructions and tests. GitHub’s automatic repository archives contain the release documentation.
+1. Run **Tonic-Setup.exe**. For a portable copy, extract the entire ZIP and open **tonic.exe**.
+2. Continue as a guest or sign in to add friends. You can connect your accounts later in **Settings**.
+3. Choose a game in **Library** and press **Play**. Some games still need their original launcher.
 
-Tonic’s original code uses the [Mozilla Public License 2.0](LICENSE). The [third-party notices](NOTICES.md) cover branding, artwork and bundled components. See [Security](SECURITY.md) for reporting guidance.
+Verified accounts sync catalog games, favorites and your profile picture by default. Turn sync off in **Settings → Profile**. Custom games, installation paths and saves stay on your PC.
+
+## Early access
+
+Check **Settings → Updates** for a new build. Tonic verifies in-app updates. The installer has no Windows publisher certificate yet, so Windows may show an unknown publisher warning.
+
+[Read the FAQ](https://toniclauncher.com/#faq) · [Report a bug](https://github.com/builtbytonic/tonic-releases/issues) · [Report a security issue](./SECURITY.md)
+
+<details>
+<summary><strong>Source and licensing</strong></summary>
+
+Each release includes **[Tonic-Source.zip](https://github.com/builtbytonic/tonic-releases/releases/latest/download/Tonic-Source.zip)** with the launcher, installer, build instructions and tests for that version. GitHub’s automatic archives contain this repository’s documentation and images.
+
+Tonic’s original code is licensed under the [Mozilla Public License 2.0](./LICENSE). See [third-party notices](./NOTICES.md) for artwork, branding and bundled components. The custom game shown above uses artwork and text from [Rockstar Games](https://www.rockstargames.com/newswire/article/3928aaa9471o3a/grand-theft-auto-vi-watch-trailer-2-now). Games are sold separately.
+
+</details>
