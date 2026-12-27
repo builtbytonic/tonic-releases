@@ -9,6 +9,10 @@
   &nbsp; · &nbsp; <a href="https://toniclauncher.com/#explore">Take the tour</a>
 </p>
 
+<p align="center">
+  <a href="https://toniclauncher.com/discord"><img src="https://toniclauncher.com/media/join-discord.png" width="188" height="48" alt="Join the Tonic Discord"></a>
+</p>
+
 ## Pick up where you left off
 
 Tonic is a free game launcher for Windows. Connect Steam, find installed Epic games or add a game from your PC. Launch it once and it moves to the front of **Continue playing**.
@@ -38,6 +42,8 @@ Tonic is a free game launcher for Windows. Connect Steam, find installed Epic ga
 Verified accounts privately sync catalog games, Favorites, profile pictures, earned achievements, playtime and recent plays. Each player has separate progress. Turn sync off in **Settings → Profile**. Custom games, installation paths, downloads, provider accounts and saves stay on your PC. [Explore all features](https://toniclauncher.com/features/).
 
 ## Early access
+
+[Join the Tonic Discord](https://toniclauncher.com/discord) for release announcements and previews. Show off your library in **#general**, get help in **#support** or tell us what to build next in **#suggestions**.
 
 Check **Settings → Updates** for a new build. Tonic verifies in-app updates. The installer has no Windows publisher certificate yet, so Windows may show an unknown publisher warning.
 
