@@ -15,7 +15,7 @@
 
 ## Pick up where you left off
 
-Tonic is a free game launcher for Windows. Connect Steam, find installed Epic games or add a game from your PC. Launch it once and it moves to the front of **Continue playing**.
+Tonic is a free game launcher for Windows. Bring your Steam, Epic and local games together. Launch a game once and it moves to the front of **Continue playing**.
 
 <p>
   <a href="./tonic-search.jpg"><img width="49%" src="./tonic-search.jpg" alt="Search results in Tonic’s light theme"></a>
@@ -24,14 +24,16 @@ Tonic is a free game launcher for Windows. Connect Steam, find installed Epic ga
 
 - **At your desk** · Search by title, browse collections and manage several games at once.
 - **On the couch** · Switch to the console layout and browse with a controller.
-- **Your own games** · Add a cover, banner, logo, screenshots and an optional music track to a custom entry.
+- **Your own games** · Add a cover, banner, logo and screenshots to a custom entry. Link a local music track to a game to hear it when you select it.
+- **Moving from Hydra** · Choose **Library → Find games** to preview a local Hydra or Hydra Native library. Bring over games, playtime, verified achievements, Favorites, collections and eligible screenshots without moving saves.
 
 ## Quick Play and sources
 
-- **GTA VI Quick Play** · Add the preset during setup or open **Settings → Connections**. Browse screenshots, game details and recommendations in your Library. Link your own Vodka 0.9.2 launcher once to play with your saved settings. You supply the game and launcher.
+- **GTA VI Quick Play** · Add the preset during setup or open **Settings → Connections**. Set up your own copy of Vodka, Vodka Continued, Darner, Tequila, Suspect or Larp More Better (LMB), then select **Link executable**. Switch between linked launchers in **Game options → Quick Play**.
+- **Downloads** · Choose Steam or Epic alongside your other sources when available. Follow store installs in Tonic, see transfer speeds and set a bandwidth limit.
 - **Sources** · Open [Tonic Sources](https://toniclauncher.com/sources/) from setup or Settings. Copy one list or all eight, then choose **Paste and add** in Tonic. Previously connected lists keep their settings.
 
-> Tonic is an independent game launcher. We’re not affiliated with Rockstar Games, Vodka or any GTA VI PC port project. Tonic doesn’t include the game, Vodka or a PC port.
+> Tonic is an independent game launcher. We’re not affiliated with Rockstar Games, Vodka or any GTA VI PC port project. You supply your own game and launcher.
 
 ## Get started
 
@@ -39,7 +41,7 @@ Tonic is a free game launcher for Windows. Connect Steam, find installed Epic ga
 2. Continue as a guest or sign in to add friends. You can connect your accounts later in **Settings**.
 3. Choose a game in **Library** and press **Play**. Some games still need their original launcher.
 
-Verified accounts privately sync catalog games, Favorites, profile pictures, earned achievements, playtime and recent plays. Each player has separate progress. Turn sync off in **Settings → Profile**. Custom games, installation paths, downloads, provider accounts and saves stay on your PC. [Explore all features](https://toniclauncher.com/features/).
+Verified accounts privately sync catalog games, Favorites, collections, profile pictures, earned achievements, playtime and recent plays. Each player has separate progress. Turn sync off in **Settings → Profile**. Custom games, installation paths, downloads, provider accounts and saves stay on your PC. [Explore all features](https://toniclauncher.com/features/).
 
 ## Early access
 
